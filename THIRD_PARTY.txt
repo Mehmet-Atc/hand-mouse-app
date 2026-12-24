@@ -1,4 +1,4 @@
-Hand Mouse, Copyright 2026 Mehmet-Atc
+Hand Mouse, Copyright 2026 Mehmet Atıcı
 Components made by others
 
 Full license texts are in the "licenses" folder of the packaged program.

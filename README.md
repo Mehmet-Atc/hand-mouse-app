@@ -2,7 +2,7 @@
 
 Control the Windows mouse with your hand and an ordinary webcam. Move your hand to move the cursor, pinch to click, and draw on the screen in the air. It is built to keep working when you step back from the laptop, for example when it is connected to a TV.
 
-Developed by **[Mehmet-Atc](https://github.com/Mehmet-Atc)**.
+Developed by **[Mehmet Atıcı](https://github.com/Mehmet-Atc)**.
 
 ![The gesture guide page in Hand Mouse](images/guide.png)
 
@@ -85,8 +85,8 @@ Known limits:
 
 ## License and credit
 
-Copyright 2026 Mehmet-Atc. All rights reserved.
+Copyright 2026 Mehmet Atıcı. All rights reserved.
 
-Hand Mouse is free to use, and you may share complete, unmodified copies free of charge. Wherever you publish, offer or present it, you must name **Mehmet-Atc** as the developer and keep the license. Copies must also link to this page. Modified versions may not be published without permission. The full terms are in [LICENSE](LICENSE).
+Hand Mouse is free to use, and you may share complete, unmodified copies free of charge. Wherever you publish, offer or present it, you must name **Mehmet Atıcı** as the developer and keep the license. Copies must also link to this page. Modified versions may not be published without permission. The full terms are in [LICENSE](LICENSE).
 
 The program includes components made by others under their own licenses. They are listed in [THIRD_PARTY.txt](THIRD_PARTY.txt).
