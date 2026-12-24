@@ -1,0 +1,33 @@
+Hand Mouse License
+
+Copyright 2026 Mehmet-Atc (https://github.com/Mehmet-Atc). All rights reserved.
+
+Hand Mouse ("the Program") was developed by Mehmet-Atc.
+
+1. Use. You may download, install and use the Program free of charge, for any
+   lawful purpose.
+
+2. Sharing. You may share complete, unmodified copies of the Program free of
+   charge, provided that you:
+   a) clearly name "Mehmet-Atc" as the developer wherever you publish or offer
+      it, together with a link to https://github.com/Mehmet-Atc/hand-mouse-app;
+   b) keep this license and all notices that come with the Program.
+
+3. Showing it publicly. If you present the Program in a publication, video,
+   website or product, you must name "Mehmet-Atc" as its developer.
+
+4. Not allowed. You may not remove or change the developer's name, claim that
+   you or anyone else made the Program, or publish modified versions of it
+   without written permission from Mehmet-Atc.
+
+5. Third-party components. The Program includes components made by others,
+   listed in THIRD_PARTY.txt. Each is covered by its own license, and nothing
+   in this license limits the rights those licenses give you. In particular,
+   you may replace the LGPL-licensed Qt and PySide6 libraries with modified
+   versions, and reverse engineer the Program as needed to debug such changes.
+
+6. Ending. These permissions end if you break these terms.
+
+7. No warranty. The Program is provided "as is", without warranty of any kind.
+   To the extent the law allows, Mehmet-Atc is not liable for any damage that
+   results from using it.

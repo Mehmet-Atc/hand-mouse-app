@@ -1,0 +1,31 @@
+Hand Mouse, Copyright 2026 Mehmet-Atc
+Components made by others
+
+Full license texts are in the "licenses" folder of the packaged program.
+
+* Hand Landmarker model (hand_landmarker.task) and MediaPipe, by Google.
+  Apache License 2.0. https://ai.google.dev/edge/mediapipe
+
+* Qt 6 and PySide6, by The Qt Company and contributors.
+  GNU Lesser General Public License v3. Used unmodified as separate library
+  files in _internal/PySide6 and _internal/shiboken6, which you may replace.
+  Source code: https://code.qt.io and https://download.qt.io/official_releases/
+
+* OpenCV, Apache License 2.0. https://opencv.org
+* NumPy, BSD 3-Clause. https://numpy.org
+* Matplotlib, Matplotlib License. https://matplotlib.org
+* Python, PSF License. https://www.python.org
+* PyInstaller bootloader, GPL v2 with an exception that allows any program to
+  be packaged with it. https://pyinstaller.org
+* Other Python packages, whose licenses are in the "licenses" folder.
+
+* Pose model (poz_modeli.npz) and guide drawings (el_cizimleri.json).
+  Derived from hand landmarks extracted from the HaGRID dataset (HAnd Gesture
+  Recognition Image Dataset, A. Kapitanov, K. Kvanchiani, A. Nagaev,
+  R. Kraynov, A. Makhliarchuk), through the sample published by cj-mills:
+  https://github.com/hukenovs/hagrid
+  https://huggingface.co/datasets/cj-mills/hagrid-sample-30k-384p
+  These two files are available under CC BY-SA 4.0
+  (https://creativecommons.org/licenses/by-sa/4.0/). Changes: landmarks were
+  extracted, normalised and used to train a pose classifier and to draw the
+  hands in the guide. No dataset photos are included.
