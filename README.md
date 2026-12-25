@@ -8,7 +8,7 @@ Developed by **[Mehmet Atıcı](https://github.com/Mehmet-Atc)**.
 
 ## What it does
 
-- **Mouse:** move, left click, double click, right click, drag and scroll.
+- **Mouse:** move, left click, double click, right click, drag, scroll and switch windows.
 - **Video and sound:** play or pause, seek, volume up and down.
 - **Air pen:** draw over anything on the screen, change colour, undo, erase.
 - **Custom gestures:** teach your own hand pose and link it to a keyboard shortcut, a program, a website or the lock screen.
@@ -44,6 +44,7 @@ Press **Ctrl+Alt+M** to pause. This also turns the camera off. Closing the windo
 | Pinch and move | Drag |
 | Thumb, index and middle fingers open, other two closed | Right click |
 | Index and middle fingers up, move up or down | Scroll |
+| Index and middle fingers up, slide right or left | Switch windows (Alt+Tab); lower your fingers to pick one |
 | Index, middle and ring fingers up, move left or right | Seek (arrow keys) |
 | Index and little fingers up, half a second | Play or pause |
 | Thumb up / thumb down | Volume up / down |
