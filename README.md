@@ -11,6 +11,7 @@ Developed by **[Mehmet Atıcı](https://github.com/Mehmet-Atc)**.
 - **Mouse:** move, left click, double click, right click, drag, scroll and switch windows.
 - **Video and sound:** play or pause, seek, volume up and down.
 - **Air pen:** draw over anything on the screen, change colour, undo, erase.
+- **Pen commands:** draw your own symbol in the air, wait 2 seconds, and it opens a website or program, presses keys or locks the screen.
 - **Custom gestures:** teach your own hand pose and link it to a keyboard shortcut, a program, a website or the lock screen.
 - **English and Turkish:** follows the Windows language. You can change it in Settings.
 - **Private:** camera pictures are processed on your computer. They are never saved or sent anywhere.
@@ -53,6 +54,14 @@ Press **Ctrl+Alt+M** to pause. This also turns the camera off. Closing the windo
 | Phone sign, about 1 second | Air pen on or off |
 
 With the pen on, pinch to draw, thumb up to change colour, thumb down to undo, and hold a fist to erase everything.
+
+## Pen commands
+
+1. Open **Settings** and go to **Pen commands** at the bottom.
+2. Enter a name and what it should do, for example `Instagram` and `https://www.instagram.com`, then press **Add and draw symbol**.
+3. The pen turns on. Draw your symbol, wait 2 seconds, then draw it once more.
+
+To use it, turn the pen on, draw the symbol and wait 2 seconds. Size and position do not matter. Simple, distinctive symbols work best. Your symbols stay on your computer.
 
 ## How well it works
 
